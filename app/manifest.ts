@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Agaaa Portfolio",
     short_name: "Agaaa",
-    description: "Portfolio of Nur Jagad Muhammad Dani - Web Developer and Photographer.",
+    description: "Portfolio of Nur Jagad Muhammad Dani - Full-stack Developer and Photographer in Kota Malang.",
     start_url: "/",
     display: "standalone",
     background_color: "#0f172a",

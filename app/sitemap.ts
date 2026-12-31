@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: 'monthly',
     priority: 0.8,
+    images: project.image ? [`${baseUrl}${encodeURI(project.image)}`] : [],
   }))
 
   return [
@@ -17,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1,
+      images: [`${baseUrl}/nur-jagad-muhammad-dani.jpg`],
     },
     ...projectPages,
   ]

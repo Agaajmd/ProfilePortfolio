@@ -8,7 +8,7 @@ export default function Footer() {
   const { t } = useLanguage()
 
   return (
-    <footer id="footer" className="relative overflow-hidden bg-secondary/50 py-8 dark:bg-secondary/20">
+    <footer id="footer" className="relative overflow-hidden bg-secondary/50 pb-24 pt-8 md:pb-8 dark:bg-secondary/20">
       {/* Soft static shapes - disabled on mobile to prevent lag */}
       <div className="absolute inset-0 -z-10 overflow-hidden opacity-25 hidden md:block">
         <div className="absolute -left-20 -top-20 h-40 w-40 rounded-full bg-primary/30 blur-3xl" />

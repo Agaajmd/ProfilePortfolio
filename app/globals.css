@@ -4,8 +4,8 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 216 47% 98%;
+    --foreground: 215 49% 11%;
     --card: 0 0% 100%;
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
@@ -27,9 +27,9 @@
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
+    --background: 217 55% 8%;
     --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
+    --card: 217 45% 11%;
     --card-foreground: 210 40% 98%;
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
@@ -73,16 +73,20 @@
     /* Ensure footer is always visible and above background */
   }
 
+  section {
+    scroll-margin-top: 4rem;
+  }
+
   .section-container {
-    @apply container mx-auto px-4 py-20 md:py-28;
+    @apply mx-auto w-full max-w-6xl px-5 py-16 md:px-8 md:py-28;
   }
 
   .section-title {
-    @apply mb-8 text-center text-3xl font-bold md:text-4xl;
+    @apply font-display text-4xl font-extrabold tracking-tight md:text-5xl;
   }
 
   .section-subtitle {
-    @apply mb-12 text-center text-lg text-muted-foreground;
+    @apply mb-8 mt-2 text-muted-foreground md:mb-12 md:text-lg;
   }
 }
 
@@ -98,4 +102,15 @@ html {
 }
 .scrollbar-none::-webkit-scrollbar {
   display: none;
+}
+
+*:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

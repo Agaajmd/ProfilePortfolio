@@ -8,7 +8,7 @@ type Dictionary = {
   nav: {
     home: string
     about: string
-    skills: string
+    experience: string
     work: string
     social: string
   }
@@ -28,9 +28,13 @@ type Dictionary = {
     p3: string
     p4: string
   }
-  skills: {
+  experience: {
     title: string
-    subtitle: string
+    certTitle: string
+    eduTitle: string
+    education: { name: string; by: string }[]
+    items: { period: string; role: string; place: string; detail: string }[]
+    certs: { name: string; by: string }[]
   }
   work: {
     title: string
@@ -54,29 +58,47 @@ const dictionary: Record<Language, Dictionary> = {
     nav: {
       home: "Home",
       about: "About",
-      skills: "Skills",
+      experience: "Experience",
       work: "Work",
       social: "Social Media",
     },
     hero: {
       welcome: "Welcome to my portfolio",
       intro: "Hi! My Name is",
-      tagline: "A passionate Web Developer & Photographer",
+      tagline: "Full-stack developer in Malang. I build web apps for real operations, and I photograph what is around me.",
       viewWork: "View My Work",
       contact: "Contact",
       downloadCv: "Download CV",
     },
     about: {
       title: "About Me",
-      role: "Web Developer & Photographer",
-      p1: "I am a Software Engineering student at SMK Telkom Malang with a deep interest in web development. My main focus is Frontend Development using Next.js and Node.js.",
-      p2: "I have practical experience in building web applications that are not only functional but also have good UI/UX. Some of the projects I have completed include a cafe ordering website, a PlayStation booking platform, and a florist business landing page.",
+      role: "Full-stack Developer & Photographer",
+      p1: "I design and build enterprise-scale web applications, logistics management (ERP) systems and online reservation platforms.",
+      p2: "I have led development teams, made apps render faster and respond better, and used SEO to make products easier to find.",
       p3: "Beyond my technical skills, I have strong leadership soft skills. My experience as a Drama Producer for Bulan Bahasa trained me in time management and team organization. I am also certified in AI fundamentals from Dicoding Academy.",
-      p4: "I am open to discussions about internship opportunities or project collaborations.",
+      p4: "I studied Software Engineering at SMK Telkom Malang, I am now studying Information Systems at Universitas Terbuka, and I am open to project collaborations.",
     },
-    skills: {
-      title: "My Skills",
-      subtitle: "Here are some of the skills I have acquired over the years",
+    experience: {
+      title: "Experience",
+      certTitle: "Certifications",
+      eduTitle: "Education",
+      education: [
+        { name: "Information Systems, Universitas Terbuka", by: "2026 - 2030" },
+        { name: "Software Engineering, SMK Telkom Malang", by: "2023 - 2026" },
+      ],
+      items: [
+        { period: "Sep 2026 - now", role: "Information Technology Consultant", place: "Youngtive Cipta Nusantara", detail: "" },
+        { period: "Jun 2026 - now", role: "Frontend Developer", place: "Machine Vision Indonesia", detail: "" },
+        { period: "Nov 2025 - May 2026", role: "Frontend Developer", place: "Machine Vision Indonesia", detail: "Developed and optimized a responsive ERP web app, integrated the APIs and collaborated with the team through Git." },
+      ],
+      certs: [
+        { name: "Fullstack Developer Competency (Very Competent)", by: "DOT Indonesia, Apr 2026" },
+        { name: "Building Gen AI Applications with Microsoft Azure", by: "Dicoding, Jun 2026" },
+        { name: "Implementing Data Science with Microsoft Fabric", by: "Dicoding, May 2026" },
+        { name: "TOEIC Listening and Reading", by: "International Test Center, Aug 2025" },
+        { name: "Siswa Tersertifikasi Gemini", by: "Google for Education, Feb 2026" },
+        { name: "Belajar Dasar AI", by: "Dicoding, Nov 2025" },
+      ],
     },
     work: {
       title: "My Work",
@@ -90,7 +112,7 @@ const dictionary: Record<Language, Dictionary> = {
       shareError: "Unable to share right now",
     },
     footer: {
-      role: "Web Developer & Photographer",
+      role: "Full-stack Developer & Photographer",
       rights: "All rights reserved.",
     },
   },
@@ -98,29 +120,47 @@ const dictionary: Record<Language, Dictionary> = {
     nav: {
       home: "Beranda",
       about: "Tentang",
-      skills: "Keahlian",
+      experience: "Pengalaman",
       work: "Proyek",
       social: "Media Sosial",
     },
     hero: {
       welcome: "Selamat datang di portofolio saya",
       intro: "Halo! Nama saya",
-      tagline: "Seorang Web Developer & Fotografer yang bersemangat",
+      tagline: "Full-stack developer di Malang. Saya membangun aplikasi web untuk kebutuhan operasional nyata, dan memotret hal di sekitar saya.",
       viewWork: "Lihat Proyek",
       contact: "Kontak",
       downloadCv: "Unduh CV",
     },
     about: {
       title: "Tentang Saya",
-      role: "Web Developer & Fotografer",
-      p1: "Saya adalah siswa Rekayasa Perangkat Lunak di SMK Telkom Malang yang memiliki minat besar pada pengembangan web. Fokus utama saya adalah Frontend Development menggunakan Next.js dan Node.js.",
-      p2: "Saya memiliki pengalaman praktis membangun aplikasi web yang tidak hanya fungsional tetapi juga memiliki UI/UX yang baik. Beberapa proyek yang sudah saya kerjakan meliputi website pemesanan cafe, platform booking PlayStation, dan landing page bisnis florist.",
+      role: "Full-stack Developer & Fotografer",
+      p1: "Saya merancang dan membangun aplikasi web skala enterprise, sistem manajemen logistik (ERP), dan platform reservasi online.",
+      p2: "Saya pernah memimpin tim pengembangan, mempercepat render dan respons aplikasi, serta menerapkan SEO agar produk lebih mudah ditemukan.",
       p3: "Selain kemampuan teknis, saya juga memiliki soft skill kepemimpinan yang kuat. Pengalaman sebagai Produser Drama pada acara Bulan Bahasa melatih saya dalam manajemen waktu dan organisasi tim. Saya juga memiliki sertifikasi dasar AI dari Dicoding Academy.",
-      p4: "Saya terbuka untuk diskusi tentang peluang magang maupun kolaborasi proyek.",
+      p4: "Saya lulusan Rekayasa Perangkat Lunak SMK Telkom Malang, kini kuliah Sistem Informasi di Universitas Terbuka, dan terbuka untuk kolaborasi proyek.",
     },
-    skills: {
-      title: "Keahlian Saya",
-      subtitle: "Berikut beberapa keahlian yang saya kuasai selama beberapa tahun terakhir",
+    experience: {
+      title: "Pengalaman",
+      certTitle: "Sertifikasi",
+      eduTitle: "Pendidikan",
+      education: [
+        { name: "Sistem Informasi, Universitas Terbuka", by: "2026 - 2030" },
+        { name: "Rekayasa Perangkat Lunak, SMK Telkom Malang", by: "2023 - 2026" },
+      ],
+      items: [
+        { period: "Sep 2026 - sekarang", role: "Konsultan Teknologi Informasi", place: "Youngtive Cipta Nusantara", detail: "" },
+        { period: "Jun 2026 - sekarang", role: "Frontend Developer", place: "Machine Vision Indonesia", detail: "" },
+        { period: "Nov 2025 - Mei 2026", role: "Frontend Developer", place: "Machine Vision Indonesia", detail: "Mengembangkan dan mengoptimalkan aplikasi web ERP responsif, mengintegrasikan API, dan berkolaborasi dengan tim lewat Git." },
+      ],
+      certs: [
+        { name: "Fullstack Developer Competency (Very Competent)", by: "DOT Indonesia, Apr 2026" },
+        { name: "Building Gen AI Applications with Microsoft Azure", by: "Dicoding, Jun 2026" },
+        { name: "Implementing Data Science with Microsoft Fabric", by: "Dicoding, Mei 2026" },
+        { name: "TOEIC Listening and Reading", by: "International Test Center, Agu 2025" },
+        { name: "Siswa Tersertifikasi Gemini", by: "Google for Education, Feb 2026" },
+        { name: "Belajar Dasar AI", by: "Dicoding, Nov 2025" },
+      ],
     },
     work: {
       title: "Proyek Saya",
@@ -134,7 +174,7 @@ const dictionary: Record<Language, Dictionary> = {
       shareError: "Tidak bisa membagikan sekarang",
     },
     footer: {
-      role: "Web Developer & Fotografer",
+      role: "Full-stack Developer & Fotografer",
       rights: "Seluruh hak cipta dilindungi.",
     },
   },

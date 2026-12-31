@@ -1,0 +1,25 @@
+# Nur Jagad Muhammad Dani (Agaaa)
+
+> Full-stack web developer and photographer in Kota Malang, Indonesia.
+
+## Facts
+- Who is Nur Jagad Muhammad Dani? Nur Jagad Muhammad Dani (Agaaa) is a full-stack web developer and photographer based in Kota Malang, Indonesia.
+- Where does Nur Jagad work? He is a Frontend Developer at Machine Vision Indonesia and an Information Technology Consultant at Youngtive Cipta Nusantara.
+- What does he build? Web applications such as ERP and logistics systems, online booking platforms, school management systems and business websites.
+- Where did he study? He studied Software Engineering at SMK Telkom Malang (2023-2026) and is studying Information Systems at Universitas Terbuka.
+- How can I contact him? Email n.jagadmd@gmail.com or send a message on LinkedIn at linkedin.com/in/nurjagadmuhammaddani.
+
+## Projects
+- [Aegix Solutions](https://nurjagadmuhammaddani.vercel.app/work/aegix-solutions): A startup that provides IT solutions and services for businesses, including web development, software development, and digital marketing.
+- [Aegix Game Station](https://nurjagadmuhammaddani.vercel.app/work/aegix-game-station): A fullstack game station platform with online booking and station management.
+- [Smart Learning Ecosystem](https://nurjagadmuhammaddani.vercel.app/work/smart-learning-ecosystem): A system for managing school activities such as attendance, grades, and schedules.
+- [Cognisense Ai](https://nurjagadmuhammaddani.vercel.app/work/cognisense-ai): A smart AI solution for accurate stress test level analysis.
+- [Cafe Order by Table](https://nurjagadmuhammaddani.vercel.app/work/cafe-order-by-table): A system for customer and admin online ordering and table-side payments.
+- [E-Commerce](https://nurjagadmuhammaddani.vercel.app/work/take-a-riz-store): Take A Riz online store.
+- [KAI Website](https://nurjagadmuhammaddani.vercel.app/work/kai-website): A responsive e-commerce platform for train ticket services.
+- [Manual Book KAI WEB](https://nurjagadmuhammaddani.vercel.app/work/manual-book-kai-web): A documentation web app with structured guides and references.
+- [Momo Florist](https://nurjagadmuhammaddani.vercel.app/work/momoflorist): A digital storefront for a Surabaya flower shop, with local SEO.
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/nurjagadmuhammaddani)
+- [GitHub](https://github.com/agaajmd)
