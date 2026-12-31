@@ -13,7 +13,7 @@ export default function Navbar() {
   const navLinks = [
     { name: t.nav.home, href: "#home" },
     { name: t.nav.about, href: "#about" },
-    { name: t.nav.skills, href: "#skills" },
+    { name: t.nav.experience, href: "#experience" },
     { name: t.nav.work, href: "#work" },
     { name: t.nav.social, href: "#footer" },
   ]
@@ -78,7 +78,7 @@ export default function Navbar() {
           className={`${
               isScrolled
                 ? "max-w-screen-xl mx-3 sm:mx-auto mt-3 sm:mt-4 h-12 sm:h-14 rounded-full border backdrop-blur supports-[backdrop-filter]:bg-white/20 bg-white/30 dark:bg-slate-900/30 border-black/10 dark:border-white/10 shadow-lg"
-              : "h-16"
+              : "h-16 bg-background/85 backdrop-blur"
           } transition-[background-color,backdrop-filter,box-shadow,border-radius,height,margin] duration-300 ease-out`}
         >
           <motion.div
@@ -170,8 +170,9 @@ export default function Navbar() {
           <ModeToggle />
           <motion.button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="ml-2 p-1"
+            className="ml-1 flex h-11 w-11 items-center justify-center"
             aria-label="Toggle menu"
+            aria-expanded={mobileMenuOpen}
             whileTap={{ scale: 0.9 }}
           >
             <AnimatePresence mode="wait">
@@ -228,11 +229,7 @@ export default function Navbar() {
           >
             <div className="max-w-screen-xl mx-4">
               <nav
-                className={`px-4 py-3 mt-2 rounded-2xl border shadow-lg backdrop-blur supports-[backdrop-filter]:bg-white/20 ${
-                  isScrolled
-                    ? "bg-white/30 dark:bg-slate-900/30 border-black/10 dark:border-white/10"
-                    : "bg-white/30 dark:bg-slate-900/30 border-black/5 dark:border-white/5"
-                } dark:[&_*]:text-foreground`}
+                className="mt-2 rounded-2xl border bg-background/95 px-4 py-3 shadow-lg backdrop-blur"
               >
               <ul className="flex flex-col space-y-4">
                 {navLinks.map((link, index) => {

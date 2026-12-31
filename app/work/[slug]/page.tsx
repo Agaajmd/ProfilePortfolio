@@ -68,7 +68,7 @@ export default async function ProjectSharePage({ params }: Props) {
     notFound()
   }
 
-  const projectImage = resolveProjectImagePath(project.image)
+  const projectImage = project.image ? resolveProjectImagePath(project.image) : null
 
   return (
     <main className="container mx-auto min-h-screen px-4 pb-16 pt-28">
@@ -83,28 +83,15 @@ export default async function ProjectSharePage({ params }: Props) {
       </div>
 
       <article className="mx-auto max-w-4xl overflow-hidden rounded-3xl border bg-card shadow-sm">
-        <div className="relative aspect-[16/9] w-full">
-          <Image
-            src={projectImage}
-            alt={project.title}
-            fill
-            priority
-            className="object-cover"
-            sizes="(max-width: 1024px) 100vw, 1024px"
-          />
-        </div>
+        {projectImage && (
+          <div className="relative aspect-[16/9] w-full">
+            <Image src={projectImage} alt={project.title} fill priority className="object-cover" sizes="(max-width: 1024px) 100vw, 1024px" />
+          </div>
+        )}
 
         <div className="p-6 md:p-8">
           <h1 className="text-3xl font-bold tracking-tight">{project.title}</h1>
           <p className="mt-4 text-muted-foreground">{project.description}</p>
-
-          <div className="mt-5 flex flex-wrap gap-2">
-            {project.tags.map((tag) => (
-              <span key={tag} className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary">
-                {tag}
-              </span>
-            ))}
-          </div>
 
           <div className="mt-7 flex flex-wrap gap-3">
             <a
@@ -116,15 +103,17 @@ export default async function ProjectSharePage({ params }: Props) {
               <ExternalLink size={16} />
               <span>Live Demo</span>
             </a>
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border px-5 py-2.5 text-sm font-medium hover:bg-secondary"
-            >
-              <Github size={16} />
-              <span>Source Code</span>
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border px-5 py-2.5 text-sm font-medium hover:bg-secondary"
+              >
+                <Github size={16} />
+                <span>Source Code</span>
+              </a>
+            )}
           </div>
         </div>
       </article>

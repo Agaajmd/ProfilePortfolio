@@ -10,16 +10,9 @@ Personal portfolio website built with Next.js App Router, TypeScript, Tailwind C
 - Work showcase with project-specific share pages
 - Social preview image per project URL
 - SEO-ready metadata, sitemap, robots, and structured data
-- Optimized for mobile scrolling and smoother interactions
-
-## Tech Stack
-
-- Next.js 15 (App Router)
-- React 19
-- TypeScript
-- Tailwind CSS
-- Framer Motion
-- Embla Carousel
+- Experience timeline, education, certifications and FAQ
+- SEO: JSON-LD, sitemap with images, robots rules for AI crawlers, `llms.txt`
+- Mobile-first layout and motion that respects reduced-motion settings
 
 ## Project Structure
 
@@ -102,7 +95,6 @@ Share URL format:
 
 Key optimizations implemented:
 
-- Heavy animated background disabled on mobile
 - Throttled scroll handling with `requestAnimationFrame`
 - Passive scroll listeners for smoother interactions
 - Lower image quality settings for card/carousel media
